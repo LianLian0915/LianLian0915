@@ -28,39 +28,29 @@
 <table width="100%">
   <tr>
     <td colspan="2" valign="top">
-      <strong>📝 智能本地记事本</strong> &nbsp;<code>Local-first</code>
+      <strong><a href="https://github.com/LianLian0915/ClearNote">✨ ClearNote</a></strong> &nbsp;<code>Local-first</code> <code>AGY Plugin</code> <code>Desktop</code>
       <br /><br />
-      纯本地存储、数据结构化，支持一键整理与提取待办、自动标签、多关键词智能搜索、JSON / Markdown 导入导出备份。
+      零依赖本地个人效率工作台，同时支持 <strong>Google Antigravity (<code>agy</code>) 看板插件</strong>与<strong>独立桌面应用</strong>，两端实时共享同一份本地数据，已集成以下三大核心模块：
+      <br /><br />
+      <strong>📝 智能本地记事本</strong>：纯本地存储、数据结构化，支持一键整理与提取待办、自动标签、多关键词智能搜索、JSON / Markdown 导入导出备份。
       <br /><br />
       <sub>
-        <a href="https://github.com/LianLian0915/[记事本仓库名]">GitHub 仓库 ↗</a>
+        <a href="https://github.com/LianLian0915/ClearNote">GitHub 仓库 ↗</a>
         &nbsp;·&nbsp;
-        <a href="[记事本在线演示链接]">在线演示 ↗</a>
+        <a href="https://github.com/LianLian0915/ClearNote#快速使用">快速使用 ↗</a>
       </sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>✅ 待办清单</strong> &nbsp;<code>Local-first</code>
+      <strong>✅ 待办清单</strong> &nbsp;<code>ClearNote</code>
       <br /><br />
-      轻量高效的任务管理，专注无打扰执行。
-      <br /><br />
-      <sub>
-        <a href="https://github.com/LianLian0915/[待办清单仓库名]">GitHub 仓库 ↗</a>
-        &nbsp;·&nbsp;
-        <a href="[待办清单在线演示链接]">在线演示 ↗</a>
-      </sub>
+      轻量高效的任务管理，支持清单 / 看板 / 四象限视图与自然语言快速录入，专注无打扰执行。
     </td>
     <td width="50%" valign="top">
-      <strong>🍅 番茄钟</strong> &nbsp;<code>Local-first</code>
+      <strong>🍅 番茄钟</strong> &nbsp;<code>ClearNote</code>
       <br /><br />
-      搭配日常待办的极简专注计时器。
-      <br /><br />
-      <sub>
-        <a href="https://github.com/LianLian0915/[番茄钟仓库名]">GitHub 仓库 ↗</a>
-        &nbsp;·&nbsp;
-        <a href="[番茄钟在线演示链接]">在线演示 ↗</a>
-      </sub>
+      搭配日常待办的极简专注计时器，支持绑定任务自动累加番茄数。
     </td>
   </tr>
 </table>
